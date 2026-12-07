@@ -2,10 +2,11 @@ import random
 
 player = 0
 bot = 0
+score = int(input('Wining score should be: '))
 
 print('Pick one\n1.Rock\n2.Paper\n3.Scisor')
 
-while player < 5 and bot < 5:
+while player < score and bot < score:
     num = random.randint(1,3)
     you = int(input('You: '))
 
@@ -25,3 +26,8 @@ while player < 5 and bot < 5:
       player += 1
     print('Your score: ', player)
     print("Bot's score: ", bot)
+
+if bot == score:
+  print('Bot is Winner')
+else:
+  print('You Won')
